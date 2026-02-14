@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تاريخنا برؤيه اجيالنا</title>
+<style>
+        body {
+          margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+             .footer {
+  background-color: #6a4805;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto; /* يخليه ينزل لآخر الصفحة */
+}
+            background-image: url("../img/_light\ back\ ground-02.png");
+            background-size:20%;
+            background-repeat:no-repeat;
+            background-position:top;
+        }
+      
+        p {
+    padding: 2px;           /* مساحة داخلية داخل الفقرة */
+    margin-bottom: 10px;     /* المسافة بين الفقرات */
+    border-radius: 5px;      /* حواف مدورة */
+  }
+
+  /* فقرة أولى، ثالثة، خامسة ... لون فاتح */
+  p:nth-child(odd) {
+    background-color: #9b5603;
+  }
+
+  /* فقرة ثانية، رابعة، سادسة ... لون أفتح أو ثاني */
+
+
+        h1 {
+            color: rgb(97, 61, 3);
+            text-align: center;
+            padding-top: 200px;
+      }
+          h2 {
+            color: rgb(222, 139, 7);
+            text-align: right;
+            padding-top: 15px;
+      }
+            h4 {
+            color: rgb(103, 7, 7);
+            text-align:center;
+            padding-top: 1px;
+      }
+          h6 {
+            color: rgb(103, 7, 7);
+            text-align:center;
+            padding-top: 1px;
+      }
+       h3 {
+            color: rgb(7, 103, 53);
+            text-align:center;
+            padding-top: 1px;
+      }
+         h5 {
+            color: rgb(103, 55, 7);
+            text-align:right;
+            padding-top: 1px;
+      }
+       .slider2 {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(99, 73, 16, 0.929);
+    background: #cdb692;
+    position: relative;
+  }
+  .slider-track {
+    display: flex;
+    gap: 10px;
+    animation: scroll 20s linear infinite;
+  }
+
+  .slider2 img {
+    width: 80px;
+    height: 40px;
+    object-fit:contain;
+    border-radius: 5px;
+    flex-shrink: 0;
+  }
+
+      
+  .slider {
+    width: 100%;
+    overflow:auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(99, 73, 16, 0.929);
+    background: #ded192;
+    position: relative;
+  }
+
+  .slider-track {
+    display: flex;
+    gap: 10px;
+    animation: scroll 20s linear infinite;
+  }
+
+  .slider-track:hover {
+    animation-play-state: paused; /* يوقف الحركة عند المرور بالماوس */
+  }
+
+  .slider img {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    flex-shrink: 20;
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+
+
+
+    
+    </style>
+</head>
+<body>
+
+
+
+<audio autoplay loop>
+  <source src="../sound/ss.mpeg">
+  متصفحك لا يدعم تشغيل الصوت.
+</audio>
+   <audio id="bgAudio" loop>
+  <source src="../sound/ss.mpeg">
+  متصفحك لا يدعم تشغيل الصوت.
+</audio>
+
+<button id="playBtn">تشغيل الصوت</button>
+<script>
+  const audio = document.getElementById('bgAudio');
+  const btn = document.getElementById('playBtn');
+
+  btn.addEventListener('click', () => {
+    if (audio.paused) {
+      audio.play();
+      btn.textContent = "إيقاف الصوت";
+    } else {
+      audio.pause();
+      btn.textContent = "تشغيل الصوت";
+    }
+  });
+</script>
+
+<ul><h5>
+  <li> <a href="#about"> نبذه عن يوم التأسيس</li>
+  <li>  <a href="#important">ابرز المعلومات عن يوم التأسيس </a>  </li>
+  <li> <a href="#history">  تاريخ التأسيس</a></li>
+  
+  <li> <a href="#capital">عاصمة    التأسيس</a></li>
+  <li> <a href="#re">الاعتراف الرسمي</a> </li>
+  <li> <a href="#sy"> رموز الشعار </a></li>
+<li><a href="#defrent"> الفرق بين   يوم التأسيس و اليوم الوطني</a></li>
+</ul></h5>
+</a>
+
+<br>
+<div class="slider2">
+  <div class="slider-track">
+<img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+<img src="../img/_light back ground-02.png"><img src="../img/_light back ground-02.png">
+  </div>
+</div>
+
+
+ <h1 id="about"> نبذة عن يوم التأسيس </h1><br>
+<p><h3>يوم التأسيس السعودي مناسبة وطنية تحتفل بها المملكة في 22 فبراير من كل عام،<br>
+   تجسيداً لذكرى تأسيس الدولة السعودية الأولى على يد الإمام محمد بن سعود عام 1727م (1139هـ) في الدرعية </p></h3></br>
+
+<p><h1 id="important">أبرز المعلومات عن يوم التأسيس:</h1>
+</p>
+<p></p>
+<ol>
+  <h2><li id="history">تاريخ التأسيس</li></h2><br>
+  <h3>
+22 فبراير 1727(30 جمادى الآخرة 1139هـ) هو التاريخ الرسمي الذي استنتجه المؤرخون لتولي الإمام محمد بن سعود الحكم وتأسيس الدولة السعودية الأولى
+</h3>
+
+<br><br><br><br><h2><li id="capital">عاصمة التأسيس</li></h2><br>
+<h3>
+الدرعية.
+أهمية اليوم: يخلد ذكرى الانطلاقة التاريخية نحو الوحدة، والاستقرار، والعدالة، ويُبرز عراقة الدولة السعودية.
+</h3>
+
+<br><br><br><br><h2><li id="re">الأعتراف الرسمي</li></h2><br>
+<h3>
+صدر أمر ملكي من خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز في 27 يناير 2022م باعتماد 22 فبراير يومًا للتأسيس، وهو إجازة رسمية.
+</h3>
+<br><br><br>
+<br><h2><li id="sy">رموز الشعار</li></h2><br>
+<h3>
+يتكون شعار "يوم التأسيس" من 5 عناصر هي: العلم السعودي، النخلة، الصقر، الخيل العربية، والسوق.
+</h3>
+</ol>
+<p></p>
+
+<h1 id="defrent">الفرق بينه وبين اليوم الوطني</h1>
+<p><h3>
+يوم التأسيس (22 فبراير) يرمز لتأسيس الدولة الأولى (1727م)، بينما اليوم الوطني (23 سبتمبر) يرمز لتوحيد المملكة العربية السعودية الحديثة على يد الملك عبدالعزيز عام 1932م. 
+</h3></p>
+<p></p>
+
+<h1>صور من حياةِ اجدادِنا</h1>
+
+<div class="slider">
+  <div class="slider-track">
+<img src="../img/1.jpeg">
+<img src="../img/2.jpeg">
+<img src="../img/3.jpeg">
+<img src="../img/4.jpeg">
+<img src="../img/5.jpeg">
+<img src="../img/6.jpeg">
+<img src="../img/7.jpeg">
+<img src="../img/8.jpeg">
+<img src="../img/9.jpeg">
+<img src="../img/10.jpeg">
+<img src="../img/11.jpeg">
+<img src="../img/12.jpeg">
+
+
+  </div>
+</div>
+
+
+<br><br><br><br><br>
+
+<h4 ><a href="https://www.foundingday.sa/" target="_blank">موقع يوم التأسيس الرسمي</a> </h4>
+ <h4> تم انشاء الموقع بواسطه طالبات الثانويه الاولى </h4>
+
+<div style="display: flex; gap: 50px; justify-content: center;">
+  <span><h6>مصممة الموقع:جنى عيظه الصيعري</h6></span>
+  <span> <h6>مصممة الصور:لين عوض القحطاني</h6></span>
+  <span><h6>اشراف المعلمة:فاطمة فيصل الكثيري </h6></span>
+  </div>
+  <a href="start.html">back</a>
+
+<footer class="footer">
+   جميع الحقوق محفوظة © 2026
+</footer>
+</body>
+</html>

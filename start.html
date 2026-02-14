@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البداية</title>
+  <style>
+        body {
+            background-image: url("../img/_light\ back\ ground-02.png");
+            background-size:20%;
+            background-repeat:no-repeat;
+            background-position:top;
+            
+        }
+        h3 {
+            color: rgb(101, 24, 3);
+            text-align:center;
+            padding-top: 15px;
+      }
+          h2 {
+            color: rgba(2, 108, 25, 0.836);
+            text-align:center;
+            padding-top: 15px;
+      }
+      .slider {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(78, 55, 6, 0.906);
+    background: #895a03;
+    position: relative;
+  }
+
+  .slider-track {
+    display: flex;
+    gap: 10px;
+    animation: scroll 20s linear infinite;
+  }
+
+  .slider img {
+    width: 180px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+    flex-shrink: 0;
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+
+        </style>
+</head>
+<body>
+<br><br><br><br><br>
+  <p>
+    <h2>قصة يوم التأسيس بعين جيل المستقبل</h2>
+<h3>
+  في زمن لم نعيشه، لكن نحمله في ذاكرتنا الجماعية، كانت الأرض تتنفس بفخر، وكانت القلوب معلقة بالأحلام<br>
+ يوم التأسيس لم يكن مجرد تاريخ على الورق، بل هو لحظة ولادة وطن صنعه أبطالنا بحب وعزم، وأرسوا قواعده على قيم الشجاعة والانتماء والوفاء<br>
+
+نحن جيل المستقبل، نفتح أعيننا على قصة بدأت قبلنا، لكننا نكملها بحكايتنا الخاصة<br>
+ نرى في كل حجر، في كل شجرة، في كل شارع، إرث الأجداد الذين حلموا بوطن يتجاوز حدود الزمان<br>
+  وكل يوم نعيشه، نكتب فصلاً جديداً في هذه القصة، نحلم ونبدع ونبني مستقبلنا على أساس أبطال الأمس<br>
+
+إنه يوم ليس فقط لنحتفل، بل لنستذكر كيف بدأت الرحلة، وكيف نستمر نحن كجيل المستقبل في رعاية الوطن، ونسرده للأجيال القادمة كما روي لنا</h3>
+  </p>
+  <br><br><br><br><t>
+<div style="display: flex; gap: 50px; justify-content: center;">
+     <span><a href="tasees.html" class="center-link">انتقال</a></span>
+</div>
+   <audio autoplay loop>
+  <source src="../sound/231.mp4">
+  متصفحك لا يدعم تشغيل الصوت.
+</audio>
+   <audio id="bgAudio" loop>
+  <source src="../sound/231.mp4">
+  متصفحك لا يدعم تشغيل الصوت.
+</audio>
+
+<button id="playBtn">تشغيل الصوت</button>
+<script>
+  const audio = document.getElementById('bgAudio');
+  const btn = document.getElementById('playBtn');
+
+  btn.addEventListener('click', () => {
+    if (audio.paused) {
+      audio.play();
+      btn.textContent = "إيقاف الصوت";
+    } else {
+      audio.pause();
+      btn.textContent = "تشغيل الصوت";
+    }
+  });
+</script>
+<div class="slider">
+  <div class="slider-track">
+    <img src="../img/y.png">
+    <img src="../img/a.png">
+    <img src="../img/44.png">
+    <img src="../img/w.png">
+    <img src="../img/o.png">
+    <img src="../img/33.png">
+    <img src="../img/i.png">
+    <img src="../img/t.png">
+    <img src="../img/22.png">
+    <img src="../img/f.png">
+    <img src="../img/e.png">
+    <img src="../img/44.png">
+     <img src="../img/y.png">
+    <img src="../img/a.png">
+    <img src="../img/44.png">
+    <img src="../img/w.png">
+    <img src="../img/o.png">
+    <img src="../img/33.png">
+    <img src="../img/i.png">
+    <img src="../img/t.png">
+    <img src="../img/22.png">
+    <img src="../img/f.png">
+    <img src="../img/e.png">
+    <img src="../img/44.png">
+    
+    </div>
+  </div>
+
+</body>
+</html>
